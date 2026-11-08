@@ -1,0 +1,7 @@
+metric,value
+raw_comments,4146.0
+unique_usable_comments,4146.0
+duplicate_comment_ids_in_raw,0.0
+duplicate_id_percentage,0.0
+blank_raw_comment_text,0.0
+unique_videos_with_comments,11.0
