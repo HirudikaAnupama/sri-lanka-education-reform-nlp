@@ -1,0 +1,17 @@
+term,in_corpus,XLM-R,mBERT,XLM-R_pieces,mBERT_pieces
+curriculum,1,▁curriculum,curriculum,1,1
+examination,0,▁examina | tion,examination,2,1
+GPA,0,▁G | PA,GP | ##A,2,2
+modules,0,▁module | s,modules,2,1
+teachers,19,▁teachers,teachers,1,1
+reforms,3,▁reform | s,reforms,2,1
+syllabus,8,▁sy | lla | bus,sy | ##lla | ##bus,3,3
+විභාගය,4,▁විභාගය,[UNK],1,1
+ගුරුවරු,30,▁ගුරු | වරු,[UNK],2,1
+පාසල,4,▁පාසල,[UNK],1,1
+අධ්‍යාපනය,41,▁අධ් | ▁යාපනය,[UNK],2,1
+විෂය,34,▁විෂය,[UNK],1,1
+கல்வி,0,▁கல்வி,கல்வி,1,1
+பரீட்சை,0,▁ப | ரீ | ட் | சை,ப | ##ர | ##ீ | ##ட் | ##சை,4,5
+ஆசிரியர்,0,▁ஆசிரியர்,ஆ | ##சிரியர்,1,2
+பாடத்திட்டம்,0,▁பாட | த்தி | ட்டம்,ப | ##ா | ##ட | ##த்தி | ##ட்டம்,3,5
