@@ -1,0 +1,5 @@
+tokeniser,mean_tokens,median_tokens,p95_tokens,max_tokens,%_over_128,%_over_512,unk_rate_%,vocab_types_in_corpus
+Regex (raw),13.9,7,45,376,0.69,0.0,,11199
+Regex (noise-reduced),11.6,6,39,352,0.54,0.0,,10859
+XLM-R,27.6,16,85,629,2.14,0.04,0.153,7460
+mBERT,21.3,13,62,493,1.15,0.0,39.332,4343

@@ -1,0 +1,7 @@
+tokeniser,script,pieces_per_word,%_words_with_unk,word_tokens
+XLM-R,latin,1.53,0.0,14437
+mBERT,latin,1.57,0.0,14437
+XLM-R,number,1.11,0.0,876
+mBERT,number,1.11,0.0,876
+XLM-R,sinhala,1.69,0.0,21026
+mBERT,sinhala,1.02,98.83,21026
