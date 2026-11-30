@@ -1,0 +1,17 @@
+﻿metric,value
+Raw rows collected,5104
+Excluded: missing comment ID,0
+Excluded: blank comment text,0
+Excluded: duplicate comment ID,6
+Unique usable comments,5098
+Top-level comments,3477
+"Replies (kept, linked by parent_id)",1621
+Replies whose parent was not collected,0
+"Comments with repeated text (flagged, not removed)",743
+Videos selected,40
+Videos failed (API error),0
+Videos with no comments returned,0
+Videos in corpus,40
+Largest video share (%),11.8
+"Meets 3,000 unique comments",True
+Meets 30% single-video limit,True
