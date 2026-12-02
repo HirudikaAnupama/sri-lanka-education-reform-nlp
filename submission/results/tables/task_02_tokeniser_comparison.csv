@@ -1,0 +1,5 @@
+﻿tokeniser,mean_tokens,median_tokens,p95_tokens,max_tokens,%_over_128,%_over_512,unknown_token_%,distinct_tokens_used
+Regex (all words),19.8,11,62,555,1.29,0.03,not applicable,19678
+Regex (noise reduced),17.0,9,55,416,0.91,0.0,not applicable,19252
+XLM-R,38.9,22,118,818,4.2,0.24,0.04,10252
+mBERT,30.7,18,93,746,2.76,0.08,40.53,6012
