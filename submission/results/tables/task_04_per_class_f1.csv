@@ -1,0 +1,7 @@
+﻿theme_label,test_comments,TF-IDF + LR,XLM-R fine-tuned,LLM zero-shot,LLM few-shot
+Appreciation and Thanks,54,0.885,0.877,0.364,0.635
+Curriculum and Subject Changes,94,0.796,0.743,0.2,0.469
+Implementation Questions and Resources,93,0.92,0.894,0.257,0.592
+Support and Opposition to the Reforms,65,0.734,0.738,0.09,0.15
+Teacher Union Opposition,12,0.917,0.917,0.0,0.165
+"Teachers, School Hours and Tuition",63,0.677,0.748,0.0,0.23

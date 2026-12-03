@@ -1,0 +1,5 @@
+﻿script,test_comments,TF-IDF + LR,XLM-R fine-tuned,LLM zero-shot,LLM few-shot
+latin,93,89.2,87.1,38.7,61.3
+mixed,32,93.8,84.4,21.9,37.5
+sinhala,239,77.8,78.7,17.6,34.7
+tamil,17,58.8,64.7,11.8,11.8

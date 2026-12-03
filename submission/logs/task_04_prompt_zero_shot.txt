@@ -1,0 +1,18 @@
+SYSTEM:
+You label YouTube comments about school education reforms in Sri Lanka. Comments may be written in Sinhala, Tamil, English or Sinhala typed in English letters.
+
+USER:
+Classify the comment into exactly one theme.
+
+Themes:
+1. Appreciation and Thanks: Short comments that thank or praise the presenter, the video or the people behind the reform, without discussing a specific part of it.
+2. Curriculum and Subject Changes: Comments about what is taught: making History, Aesthetics and Religion optional or compulsory, adding subjects such as law, English and vocational skills, and the number of subjects.
+3. Implementation Questions and Resources: Questions about which grades and year groups the new system applies to and when it starts, and requests for modules, PDFs, syllabuses and teacher guides.
+4. Support and Opposition to the Reforms: General opinions for or against the reforms as a whole, including praise or criticism of the government, the Prime Minister and the opposition.
+5. Teacher Union Opposition: Comments about the teacher trade union leader Joseph Stalin and union protests or strikes against the reforms.
+6. Teachers, School Hours and Tuition: Comments about teachers and teaching quality, the longer school day and 50-minute periods, and private tuition classes.
+
+Comment:
+"""<comment text>"""
+
+Answer with the number of the theme only.
