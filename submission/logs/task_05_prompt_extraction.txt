@@ -1,0 +1,31 @@
+SYSTEM:
+You extract structured information from YouTube comments about school education reforms in Sri Lanka. Comments may be written in Sinhala, Tamil, English or Sinhala typed in English letters. You answer with JSON only.
+
+USER:
+Read the comment and fill in four fields.
+
+Fields:
+- "issue": the part of the education reform the comment is about.
+- "stakeholder": the group of people the comment says is affected, such as students, teachers or parents.
+- "opinion": the concern or view of the writer, in one short sentence.
+- "proposed_action": what the writer says should be done.
+
+Rules:
+1. Use only information that is in the comment. Do not guess.
+2. If the comment does not give a field, write null for it. Many comments have no proposed action.
+3. Write every value in English and keep the meaning of the original language.
+4. Return one JSON object with exactly these four fields and no other text.
+
+Example comment:
+"""Rural schools do not have enough computers. The government should improve facilities before introducing digital exams."""
+Example answer:
+{"issue": "Digital examination facilities", "stakeholder": "Rural school students", "opinion": "Rural schools do not have enough computers", "proposed_action": "Improve school computer facilities before introducing digital exams"}
+
+Example comment:
+"""The school day is too long now. Children come home very tired."""
+Example answer:
+{"issue": "School hours", "stakeholder": "Children", "opinion": "The longer school day is tiring for children", "proposed_action": null}
+
+Comment:
+"""<comment text>"""
+Answer:

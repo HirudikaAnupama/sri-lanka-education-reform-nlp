@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "do_sample": false,
+  "max_new_tokens": 200,
+  "max_comment_characters": 800,
+  "max_retries": 1,
+  "precision": "torch.float16",
+  "device": "cuda"
+}
