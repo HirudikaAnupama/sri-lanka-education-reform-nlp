@@ -1,0 +1,3 @@
+﻿model,length_limit,mean_tokens,%_comments_over_limit,unknown_%_all,unknown_%_sinhala,unknown_%_tamil,unknown_%_latin,unknown_%_mixed
+MiniLM,128,39.7,4.56,0.04,0.03,0.0,0.08,0.02
+LaBSE,256,37.9,1.14,0.03,0.03,0.0,0.03,0.03
