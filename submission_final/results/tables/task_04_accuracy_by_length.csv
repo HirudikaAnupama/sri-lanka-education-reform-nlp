@@ -1,0 +1,4 @@
+﻿length,test_comments,TF-IDF + LR,XLM-R fine-tuned,LLM zero-shot,LLM few-shot
+short (1-10 words),152,81.6,90.1,40.1,64.5
+medium (11-30 words),147,74.1,81.6,23.8,42.9
+long (31+ words),73,74.0,74.0,34.2,34.2

@@ -1,0 +1,61 @@
+SYSTEM:
+You label YouTube comments about school education reforms in Sri Lanka. Comments may be written in Sinhala, Tamil, English or Sinhala typed in English letters.
+
+USER:
+Classify the comment into exactly one theme.
+
+Themes:
+1. Appreciation and Thanks: Short comments that thank or praise the presenter, the video or the explanation.
+2. Curriculum and Subject Changes: Comments about what is taught: whether History, Aesthetics and Religion should be compulsory or optional, and which subjects should be added or removed.
+3. Implementation Questions and Resources: Questions about which grades and year groups the new system applies to and when it starts, and requests for modules, syllabuses and PDF files.
+4. Support and Opposition to the Reforms: General opinions for or against the reforms as a whole, including praise or criticism of the government, the President, the Prime Minister and the opposition.
+5. Teachers, School Hours and Tuition: Comments about teachers and teaching quality, the longer school day and period length, and private tuition classes.
+
+Examples:
+
+Comment:
+"""සමහර විශයන් උගන්නන්න ගුරුවරු නෑ.it එහෙම a/l කරන අය school ගිහින් ගොඩාක් නිකම් ඉන්නෙ.උගන්නන්නෙ නැ"""
+Answer: 5
+
+Comment:
+"""Good jobs madam thank ❤"""
+Answer: 1
+
+Comment:
+"""සර් ඇත්තටම අපෙ 6 වසර ඉන්න දරුවන්ට 2026 දී මේ syllabus එක එනවද?"""
+Answer: 3
+
+Comment:
+"""හරිම පැහැදිලියි sir. Godak ස්තූතියි ❤"""
+Answer: 1
+
+Comment:
+"""Mr. President, your vision for changing Sri Lanka’s education system is great! I’m proud of you and truly appreciate your dedication to our country’s future."""
+Answer: 4
+
+Comment:
+"""we are not here to learn history. we are here to make history. history as a school subject is useless af"""
+Answer: 2
+
+Comment:
+"""மாணவர்கள் வெவ்வேறு பாடத்தெரிவுகளை மேற்கொள்ளும் போது போதியளவு வகுப்பறைகள் இல்லாத பாடசாலைகள் யாது செய்வது? 14 பாடத்தெரிவுகளில் இப்பிரச்சினை வரும் தானே?"""
+Answer: 5
+
+Comment:
+"""2026 grade 10 ලමයිටත් new syllabus එකද ? 🤔"""
+Answer: 3
+
+Comment:
+"""ඉතිහාසය,කලා විශයන් 9 වසරට වෙනකන් ඉගැන්වූවම මදිද. හැමෝටම ගණිතය එක විදියට බෑ වගේම හැමෝටම කලා විශයනුත් බෑ.දරුවෝ කැමති පාරක යන්න අඩිතාලමක් දාන්න නේ මේ උත්සාහය කියලා මේ මිනිස්සුන්ට තේරෙන්නෙ නෑ නේ."""
+Answer: 2
+
+Comment:
+"""මේ කියන එක සත්‍යකි.අධ්‍යාපනය මේ කියන ආකාරයට වෙනස් නොකර රට ගොඩනගා ගත නොහැකිය."""
+Answer: 4
+
+Now classify this comment.
+
+Comment:
+"""<comment text>"""
+
+Answer with the number of the theme only.
