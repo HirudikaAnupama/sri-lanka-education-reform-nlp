@@ -1,0 +1,8 @@
+﻿measure,yes,share_%,a_good_result_is
+issue_correct,48,48.0,high
+stakeholder_correct,43,43.0,high
+opinion_correct,20,20.0,high
+action_correct,79,79.0,high
+invented_information,75,75.0,low
+language_misunderstood,70,70.0,low
+all_four_fields_correct,11,11.0,high

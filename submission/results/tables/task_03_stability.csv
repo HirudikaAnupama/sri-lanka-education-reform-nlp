@@ -1,0 +1,3 @@
+﻿row,model,method,size,samples,mean_ARI,lowest_ARI
+0,MiniLM,HDBSCAN,15,5,0.741,0.732
+1,MiniLM,HDBSCAN,15,10,0.773,0.765

@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-12-06T13:04:09",
+  "operating_system": "Windows 11",
+  "python": "3.13.6",
+  "seed": 42,
+  "device": "cuda",
+  "running_in": "Jupyter or VS Code on a local computer",
+  "keys_found": {
+    "YOUTUBE_API_KEY": true,
+    "HF_TOKEN": true
+  },
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_memory_gb": 4.3,
+  "torch_build": "2.15.0+cu132",
+  "packages": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "python-dotenv": "1.2.4",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "sentence-transformers": "6.3.0",
+    "sentencepiece": "0.2.3",
+    "huggingface-hub": "2.4.0",
+    "umap-learn": "0.6.0",
+    "hdbscan": "0.8.44",
+    "pydantic": "2.14.4",
+    "ipywidgets": "8.1.9"
+  },
+  "models": {
+    "labse": {
+      "name": "sentence-transformers/LaBSE",
+      "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b"
+    },
+    "minilm": {
+      "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "xlmr": {
+      "name": "xlm-roberta-base",
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+    },
+    "mbert": {
+      "name": "bert-base-multilingual-cased",
+      "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8"
+    },
+    "llm": {
+      "name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "translator": {
+      "name": "facebook/nllb-200-distilled-600M",
+      "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
+    }
+  }
+}

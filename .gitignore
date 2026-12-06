@@ -24,3 +24,7 @@ htmlcov/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Large fine-tuned model (about 1.1 GB), too big for GitHub
+submission/models/task_04_xlmr/
+submission_final/models/task_04_xlmr/

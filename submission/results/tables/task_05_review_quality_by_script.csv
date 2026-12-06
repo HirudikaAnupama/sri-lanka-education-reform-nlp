@@ -1,0 +1,5 @@
+﻿script,records,issue_correct,stakeholder_correct,opinion_correct,action_correct,invented_information,language_misunderstood,all_four_fields_correct
+latin,31,83.9,64.5,58.1,100.0,32.3,32.3,35.5
+mixed,17,76.5,47.1,5.9,88.2,82.4,52.9,0.0
+sinhala,31,9.7,19.4,0.0,64.5,96.8,100.0,0.0
+tamil,21,28.6,42.9,4.8,61.9,100.0,95.2,0.0

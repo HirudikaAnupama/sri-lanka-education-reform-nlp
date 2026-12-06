@@ -1,0 +1,7 @@
+﻿model,language,same_topic_similarity,different_topic_similarity,gap,matched_correctly
+MiniLM,sinhala,0.206,0.105,0.101,3 of 5
+MiniLM,tamil,0.18,0.096,0.085,1 of 5
+MiniLM,singlish,0.056,0.028,0.027,1 of 5
+LaBSE,sinhala,0.87,0.381,0.489,5 of 5
+LaBSE,tamil,0.91,0.392,0.518,5 of 5
+LaBSE,singlish,0.228,0.105,0.122,3 of 5

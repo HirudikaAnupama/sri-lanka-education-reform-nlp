@@ -1,0 +1,9 @@
+﻿script,tokeniser,pieces_per_word,%_words_with_unknown,words_in_corpus
+latin,XLM-R,1.61,0.0,23320
+latin,mBERT,1.65,0.0,23320
+number,XLM-R,1.15,0.0,2000
+number,mBERT,1.16,0.0,2000
+sinhala,XLM-R,1.71,0.0,46209
+sinhala,mBERT,1.03,98.63,46209
+tamil,XLM-R,2.09,0.0,2564
+tamil,mBERT,3.4,0.0,2564

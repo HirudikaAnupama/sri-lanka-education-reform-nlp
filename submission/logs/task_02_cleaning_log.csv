@@ -1,0 +1,12 @@
+﻿step,action,comments_affected
+html_entities_and_tags,modify,0
+unicode_nfc_and_zero_width,modify,337
+urls_to_placeholder,modify,36
+mentions_to_placeholder,modify,343
+timestamps_to_placeholder,modify,17
+repeated_letters,modify,35
+repeated_emoji_and_punctuation,modify,1232
+whitespace,modify,1346
+remove_too_short,remove,1227
+remove_duplicate_text,remove,136
+remove_spam,remove,1

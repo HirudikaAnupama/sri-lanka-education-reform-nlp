@@ -1,0 +1,5 @@
+﻿experiment,accuracy,macro_precision,macro_recall,macro_f1,seconds,note,invalid_answers,test_comments
+TF-IDF + LR,0.772,0.772,0.777,0.772,3,"word+char features, C=1.0",0,372
+XLM-R fine-tuned,0.836,0.839,0.844,0.84,987,"epoch 5 of 5, max length 128, cuda",0,372
+LLM zero-shot,0.325,0.358,0.357,0.312,423,"Qwen/Qwen2.5-1.5B-Instruct, 21 invalid answers",21,372
+LLM few-shot,0.5,0.528,0.532,0.508,1463,"Qwen/Qwen2.5-1.5B-Instruct, 10 examples, 0 invalid answers",0,372

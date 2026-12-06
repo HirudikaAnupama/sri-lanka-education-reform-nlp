@@ -1,0 +1,9 @@
+﻿metric,value
+Raw comments collected,5006
+Unique usable comments,5000
+Duplicate comment IDs in raw data,6
+Duplicate comment IDs (%),0.12
+Comments repeating an earlier text,598
+Comments repeating an earlier text (%),11.96
+Top-level comments,3295
+Replies,1705
