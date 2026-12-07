@@ -1,0 +1,9 @@
+﻿review_question,records_yes,records_no,yes_%,margin_of_error_%,better_when_yes_is
+Issue is correct,48,52,48.0,9.8,high
+Stakeholder is correct,51,49,51.0,9.8,high
+Opinion is correct,23,77,23.0,8.2,high
+Proposed action is correct,71,29,71.0,8.9,high
+Record has invented information,76,24,76.0,8.4,low
+Language was misunderstood,73,27,73.0,8.7,low
+Comment itself is ambiguous,13,87,13.0,6.6,low
+All four fields are correct,16,84,16.0,7.2,high

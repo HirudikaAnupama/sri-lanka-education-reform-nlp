@@ -1,0 +1,523 @@
+﻿comment_id,attempt,valid,error,raw_answer
+Ugw3m1pYB026O3jNVOR4AaABAg.AQq1dzw6SGwAQqH6ngQBJS,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Feedback was appreciated"", ""proposed_action"": null}"
+UgwExAlGdWR3xRbXL8J4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""The video was helpful"", ""proposed_action"": null}"
+UgwMT4JGDcEpEYSuv4J4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Excellent teaching"", ""proposed_action"": null}"
+Ugwn5tmpZzWka9Yd6QF4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""The video was appreciated"", ""proposed_action"": null}"
+UgxFr8PrtMRGoFASyhl4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher-student interaction"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There is a lack of meaningful communication between teachers and students."",
+  ""proposed_action"": null
+}
+```"
+UgxdAFRgNNc8xdCMbDV4AaABAg,1,True,,"```json
+{
+  ""issue"": null,
+  ""stakeholder"": null,
+  ""opinion"": ""The explanation was clear"",
+  ""proposed_action"": null
+}
+```"
+UgyucsnQEr-HXI9osth4AaABAg,1,True,,"{""issue"": ""Unit understanding"", ""stakeholder"": ""Students"", ""opinion"": ""I did not understand the unit previously, but now I understand it thanks to your teacher."", ""proposed_action"": null}"
+Ugz00FLY1cgQiyBEoSB4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Great job by Mr. President"", ""proposed_action"": null}"
+UgzLfIP1Nbrlam6Rnqh4AaABAg,1,True,,"```json
+{
+  ""issue"": null,
+  ""stakeholder"": null,
+  ""opinion"": ""The explanation was clear"",
+  ""proposed_action"": null
+}
+```"
+UgzYdf7gAfybAm2w3Ip4AaABAg.AallKlMtiTxAan27nCUMnt,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""I am confused"", ""proposed_action"": null}"
+UgzgusdNsgvPAhsSGUd4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""A significant decision has been made"", ""proposed_action"": null}"
+UgzmwvMooFjl__yNxvl4AaABAg,1,True,,"{""issue"": ""Teacher-centered approach vs. Child-centered approach"", ""stakeholder"": ""Students"", ""opinion"": ""Child-centered approach is better than teacher-centered approach"", ""proposed_action"": null}"
+UgzqRFpNyaSRwQYhvcV4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""The information was helpful"", ""proposed_action"": null}"
+UgwI5HjlzLZuOxb5OsJ4AaABAg.APFcoOtoeM7APFkLopdk7H,1,True,,"{""issue"": ""Discrimination against women"", ""stakeholder"": ""Women"", ""opinion"": ""There is discrimination against women"", ""proposed_action"": null}"
+UgwLKUx_CjeowRl6wU94AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher-student interaction"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There is less communication between teachers and students."",
+  ""proposed_action"": null
+}
+```"
+UgwNikGnd3VV-l2tpG94AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher-student interaction"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There is less communication between teachers and students."",
+  ""proposed_action"": null
+}
+```"
+UgwY_rIHJHMlKpsFzeF4AaABAg,1,True,,"{""issue"": ""Education system"", ""stakeholder"": ""All stakeholders"", ""opinion"": ""The current education system needs improvement"", ""proposed_action"": null}"
+UgxUya-X2CCMz0iu7zx4AaABAg.AKlD7CEApIZAKlI6ukShG3,1,True,,"{""issue"": ""Teacher-student relationship"", ""stakeholder"": ""Students"", ""opinion"": ""The teacher-student relationship needs improvement"", ""proposed_action"": null}"
+Ugxb-XxUKGyXFrtBt1Z4AaABAg,1,True,,"{""issue"": ""school schedule length"", ""stakeholder"": ""students"", ""opinion"": ""The current school schedule is too long"", ""proposed_action"": null}"
+UgxeTVb5ykePcKR04ah4AaABAg,1,True,,"{""issue"": ""Teacher training"", ""stakeholder"": ""Teachers"", ""opinion"": ""There needs to be more teacher training"", ""proposed_action"": null}"
+UgxfEo0tq-SzrUvbzDJ4AaABAg.AKsCfVbqcXiAKwvjgSIKzV,1,True,,"{""issue"": ""Teacher-student relationship"", ""stakeholder"": ""Students"", ""opinion"": ""There is an issue with the teacher-student relationship"", ""proposed_action"": null}"
+Ugxsg2fROr2Hc18Pj194AaABAg,1,True,,"{""issue"": ""Education reform"", ""stakeholder"": ""Students"", ""opinion"": ""No specific opinion mentioned"", ""proposed_action"": null}"
+UgxxdAHteGWbhkBRuS14AaABAg,1,True,,"{""issue"": ""Teacher-student interaction"", ""stakeholder"": ""Students"", ""opinion"": ""There is less communication between teachers and students"", ""proposed_action"": null}"
+UgyKUjr47hG3fPE6SXZ4AaABAg,1,True,,"{""issue"": ""Teacher's role in governance"", ""stakeholder"": ""Teachers"", ""opinion"": ""The teacher's role needs to be more involved in decision-making processes"", ""proposed_action"": null}"
+Ugydg-riN-8M76pbweR4AaABAg,1,True,,"{""issue"": ""Teacher-student interaction"", ""stakeholder"": ""Students"", ""opinion"": ""Teachers need to engage more with students"", ""proposed_action"": null}"
+UgzBuCfWmEHcMCNhJ-h4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""The teacher workload is excessive."",
+  ""proposed_action"": null
+}
+```"
+UgzSTqIAbNe-o9PLhgx4AaABAg,1,True,,"{""issue"": ""Teacher-student interaction"", ""stakeholder"": ""Students"", ""opinion"": ""There are many issues among students"", ""proposed_action"": null}"
+UgzeOpfkX-M5_TpWQXR4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""The speaker likes the video"", ""proposed_action"": null}"
+UgzzrewDxWUioLWpv2l4AaABAg,1,True,,"{""issue"": ""Teacher's attitude towards reforms"", ""stakeholder"": ""Teachers"", ""opinion"": ""Teachers are not enthusiastic about the current educational reforms"", ""proposed_action"": null}"
+UgzsSG7nIJ5PapbtkSt4AaABAg.AQqCNXiJPu2AQsUTE2_lOY,1,True,,"{""issue"": ""School buildings"", ""stakeholder"": ""Students"", ""opinion"": ""Old and dilapidated school buildings are causing problems"", ""proposed_action"": null}"
+UgwzYQjUz_EQEpDushd4AaABAg,1,True,,"```json
+{
+  ""issue"": ""History subjects"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The number of History subjects is incorrect."",
+  ""proposed_action"": ""Correct the number of History subjects.""
+}
+```"
+UgxSS_e_RjntsyjYZnN4AaABAg,1,True,,"{""issue"": ""History curriculum"", ""stakeholder"": ""Students"", ""opinion"": ""The current history curriculum is outdated and lacks relevance."", ""proposed_action"": null}"
+UgylWtOvYAFO3Zdmb1t4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""No specific information provided regarding Chinese education policies"", ""proposed_action"": null}"
+UgzW-lhnmGOZnV60OBB4AaABAg,1,True,,"{""issue"": ""Political corruption"", ""stakeholder"": ""General public"", ""opinion"": ""Politicians involved in corrupt activities are dishonest"", ""proposed_action"": null}"
+UgzW-lhnmGOZnV60OBB4AaABAg.AS-H3H8JonIAS-KIpMTJ66,1,True,,"```json
+{
+  ""issue"": ""Adultery content in textbooks"",
+  ""stakeholder"": ""Students and parents"",
+  ""opinion"": ""There was no adultery content in the textbook, but some promises and lies were made by the JVP government."",
+  ""proposed_action"": null
+}
+```"
+UgzX-_g_Oc39w7lC8Jp4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Tea and coconut industry are missing"", ""proposed_action"": null}"
+UgzuAaGYwZz_-eB70md4AaABAg,1,True,,"{""issue"": ""Internet access restrictions"", ""stakeholder"": ""Everyone"", ""opinion"": ""People cannot access certain websites due to age restrictions."", ""proposed_action"": null}"
+Ugw4F7E-7NNPZeFT3Ph4AaABAg.AKkab0CGo_GAKqn3hfv9EB,1,True,,"{
+  ""issue"": ""school schedule"",
+  ""stakeholder"": ""students"",
+  ""opinion"": ""The current school schedule is too long and affects students' health and well-being"",
+  ""proposed_action"": ""Reduce the number of subjects to make the school schedule more manageable""
+}"
+Ugwto005D-suri5yZ3F4AaABAg,1,True,,"{""issue"": ""Subject matter"", ""stakeholder"": ""Students"", ""opinion"": ""The topic being discussed is inappropriate"", ""proposed_action"": null}"
+UgzbmN81-zjx70Oy6Gt4AaABAg.ARVpkbMsf3LARWqkzCLrq-,1,True,,"```json
+{
+  ""issue"": ""Computer availability"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There are insufficient computers available."",
+  ""proposed_action"": null
+}
+```"
+UgziL9gDTxt2VgWhIuN4AaABAg,1,True,,"{""issue"": ""Science curriculum"", ""stakeholder"": ""Students"", ""opinion"": ""Science curriculum is outdated and irrelevant to modern technology."", ""proposed_action"": null}"
+Ugw8t8phsEIeszZjx8d4AaABAg,1,True,,"{
+  ""issue"": ""Quality of Math lessons"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current quality of Math lessons needs improvement."",
+  ""proposed_action"": ""Revise and enhance the teaching methods to make them more engaging and effective.""
+}"
+Ugwbc_5GMprVHcCYqdt4AaABAg,1,True,,"{""issue"": ""Education technology integration"", ""stakeholder"": ""Students, Teachers, Parents"", ""opinion"": ""English and AI technologies are being introduced without proper consideration."", ""proposed_action"": null}"
+Ugwto005D-suri5yZ3F4AaABAg.A1TZnHp3u6FA7TKBqjyuhf,1,True,,"{""issue"": ""Education policy changes"", ""stakeholder"": ""Students"", ""opinion"": ""There has been no change in education policies"", ""proposed_action"": null}"
+Ugx9Rih38imPqlC8Ytt4AaABAg,1,True,,"{""issue"": ""Education reforms"", ""stakeholder"": ""General public"", ""opinion"": ""The reforms are unclear"", ""proposed_action"": null}"
+UgxIoAMVOaFTxDdnqEd4AaABAg.AKlsi7JFvIuAKni8ZC-LzB,1,True,,"{""issue"": ""Teacher-student interaction"", ""stakeholder"": ""Students"", ""opinion"": ""There is less teacher-student interaction due to increased class sizes."", ""proposed_action"": null}"
+UgyAiVZx_DciU2JOAxB4AaABAg.AKidrG94GGdAKkg23D0T5n,1,True,,"```json
+{
+  ""issue"": ""Exam duration"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current exam duration is too long, affecting students' performance."",
+  ""proposed_action"": ""Reduce the length of exams to better accommodate student needs.""
+}
+```"
+UgyE_UtxgwNHCt8KuBt4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Education policy implementation"",
+  ""stakeholder"": ""Students, Teachers, Parents"",
+  ""opinion"": ""Implementation of new education policies has been slow."",
+  ""proposed_action"": null
+}
+```"
+UgyJMqkBnjCjhDTumwF4AaABAg,1,True,,"{""issue"": ""Teacher training programs"", ""stakeholder"": ""Teachers"", ""opinion"": ""There are insufficient teacher training programs"", ""proposed_action"": null}"
+Ugyef6Av6Tw0PO5MYbN4AaABAg,1,True,,"{
+  ""issue"": ""School hours"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The longer school day is tiring for students"",
+  ""proposed_action"": null
+}"
+UgzK19VGeLY6UAUb-3F4AaABAg,1,True,,"{""issue"": ""Education quality"", ""stakeholder"": ""Students"", ""opinion"": ""The quality of education has decreased"", ""proposed_action"": null}"
+UgzeGh2K94975I_sPvZ4AaABAg,1,True,,"{
+  ""issue"": ""Education reform"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current educational system needs improvement to better prepare students."",
+  ""proposed_action"": ""Implement new teaching methods and resources.""
+}"
+Ugzu7yy3eRot7NeB-oF4AaABAg.AL8_hdmQx3XAL8tePU_4tW,1,True,,"{
+  ""issue"": ""Student safety"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There are concerns about student safety on campus."",
+  ""proposed_action"": null
+}"
+UgwA5y1SYQI88C_PsIt4AaABAg.AQjx-or34MDAQkzj0afcpI,1,True,,"```json
+{
+  ""issue"": ""school curriculum"",
+  ""stakeholder"": ""students"",
+  ""opinion"": ""The current school curriculum includes unnecessary subjects like mathematics and science."",
+  ""proposed_action"": null
+}
+```"
+UgwIwDsqDiycXU0mm0x4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher training"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""There are insufficient teacher training programs."",
+  ""proposed_action"": ""Increase funding for teacher training programs.""
+}
+```"
+UgxBAPOAwlYXwfm4Dv94AaABAg,1,True,,"{""issue"": ""Student safety during extracurricular activities"", ""stakeholder"": ""Students"", ""opinion"": ""Extracurricular activities pose risks to student safety"", ""proposed_action"": null}"
+UgxGjG4F9gotEWVK2dV4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Student safety"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Safety measures are needed to protect students."",
+  ""proposed_action"": null
+}
+```"
+UgyKe1L_3RYdzl4zCj94AaABAg.AQrFscmM111AQrLKGCe3vO,1,True,,"{
+  ""issue"": ""Classroom setup"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current classroom setup is inadequate for modern teaching methods."",
+  ""proposed_action"": ""Upgrade classroom infrastructure to support new educational technologies.""
+}"
+Ugz20cgbqbDMO1lD5FB4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Classroom management"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Classroom management can be improved by making classes more engaging."",
+  ""proposed_action"": null
+}
+```"
+UgzLSOZUAQlRAN67pvt4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Student engagement"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The teacher's approach to engaging students is ineffective."",
+  ""proposed_action"": ""Revise teaching methods to better engage students.""
+}
+```"
+UgwRXn9FbZr5Ym0uFZR4AaABAg,1,True,,"{""issue"": ""Grade 6 assessment methods"", ""stakeholder"": ""Students"", ""opinion"": ""Assessment methods are unclear"", ""proposed_action"": null}"
+UgwshWp_yIOqII4Qw4N4AaABAg,1,True,,"{""issue"": ""O/L exam structure"", ""stakeholder"": ""Students"", ""opinion"": ""The O/L exam system needs to change"", ""proposed_action"": null}"
+Ugx0zMYADT3E2w6bSnx4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Presentation request"", ""proposed_action"": null}"
+UgxMxwirWAn_5KaWKaF4AaABAg,1,True,,"{""issue"": ""Outdated syllabus"", ""stakeholder"": ""Students"", ""opinion"": ""The syllabus is outdated and wastes time"", ""proposed_action"": null}"
+Ugxgv2s4KT4GU05isFt4AaABAg,1,True,,"{""issue"": ""O/L exam structure"", ""stakeholder"": ""Students"", ""opinion"": ""Lack of clarity in O/L exam structure"", ""proposed_action"": null}"
+Ugz3YhueDp8ymCK69ch4AaABAg,1,True,,"{""issue"": ""Education reform timeline"", ""stakeholder"": ""Students"", ""opinion"": ""There should be a clearer timeline for educational reforms to help students prepare."", ""proposed_action"": null}"
+UgzLgKLyf1AtwjDUdDd4AaABAg,1,True,,"{
+  ""issue"": ""Classroom management"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""Students are being punished excessively without proper justification"",
+  ""proposed_action"": null
+}"
+UgzgAA487AZIxebyl3F4AaABAg,1,True,,"{""issue"": ""Grade 10 curriculum relevance"", ""stakeholder"": ""Students"", ""opinion"": ""Next year's Grade 10 curriculum needs to be more relevant."", ""proposed_action"": null}"
+Ugzqd1bo37u2ZyMSo0J4AaABAg,1,True,,"{""issue"": ""Homosexual content in the curriculum"", ""stakeholder"": ""Students"", ""opinion"": ""This addition seems inappropriate"", ""proposed_action"": null}"
+UgwwK5i5FM1NMSBKsIt4AaABAg,1,True,,"{""issue"": ""English-medium instruction"", ""stakeholder"": ""students"", ""opinion"": ""Students are confused by the change to an English-only curriculum"", ""proposed_action"": null}"
+Ugwz_hmDCImyvhsrk1p4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Joining classes late causes problems"", ""proposed_action"": null}"
+UgyqxCQsVFpUg54LTll4AaABAg,1,True,,"{""issue"": ""No specific issue mentioned"", ""stakeholder"": ""General public"", ""opinion"": ""People are amused by the educational reform announcement"", ""proposed_action"": null}"
+UgzLBT366RGTRX_sFQZ4AaABAg.AdDrUUjAEWDAdc5_Schq2r,1,True,,"```json
+{
+  ""issue"": ""Syllabus changes"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The new syllabus will affect their learning."",
+  ""proposed_action"": null
+}
+```"
+Ugz_Yb1qhPhnh0FjdOd4AaABAg,1,True,,"{""issue"": ""New syllabus implementation"", ""stakeholder"": ""Students"", ""opinion"": ""New syllabus implementation is unclear"", ""proposed_action"": null}"
+UgwDyq4r-ssvKAw7ikd4AaABAg,1,True,,"{""issue"": ""school calendar changes"", ""stakeholder"": ""students"", ""opinion"": ""Students are confused by the new school schedule"", ""proposed_action"": null}"
+Ugwl88tO-_D9yjj1m694AaABAg,1,True,,"{""issue"": ""O-Level examinations"", ""stakeholder"": ""Students"", ""opinion"": ""There are no online O-Level examinations"", ""proposed_action"": null}"
+UgwxiHwC7PUN0LWeK6F4AaABAg.AWSTPrLq6qjAWSWWYjZwZc,1,True,,"{
+  ""issue"": ""New curriculum introduction"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The new curriculum will cause confusion among students."",
+  ""proposed_action"": null
+}"
+UgxOptl8UkWZXReaHY94AaABAg,1,True,,"{""issue"": ""O-Level examinations"", ""stakeholder"": ""Students"", ""opinion"": ""There are many issues with O-Level examinations"", ""proposed_action"": null}"
+UgxwmA5_9ttnNLKtDjN4AaABAg,1,True,,"```json
+{
+  ""issue"": ""school schedule"",
+  ""stakeholder"": ""students"",
+  ""opinion"": ""The current school schedule is inconvenient and affects student well-being"",
+  ""proposed_action"": ""Adjust the school schedule to better fit students' needs""
+}
+```"
+UgyhDR9qnH9Pe0UzMOh4AaABAg,1,True,,"{""issue"": ""Teacher training"", ""stakeholder"": ""Teachers"", ""opinion"": ""There is a need to train more teachers"", ""proposed_action"": null}"
+Ugz2eimKK0aGt8UgLB54AaABAg.AKkVHpBVuaKAKkZk9gg59J,1,True,,"{""issue"": ""Student punishment methods"", ""stakeholder"": ""Students"", ""opinion"": ""There are too many punishments for minor issues"", ""proposed_action"": null}"
+UgzSZYTQLJqxT1p8UgR4AaABAg.AalLABoMl1GAallWh4S79t,1,True,,"{""issue"": ""school schedule length"", ""stakeholder"": ""students"", ""opinion"": ""The current school schedule is too long"", ""proposed_action"": null}"
+Ugzih934F0cZIzkfO7p4AaABAg.AWRc7ThbTFhAWSCl5-vZU5,1,True,,"```json
+{
+  ""issue"": ""Government's role in promoting digital literacy"",
+  ""stakeholder"": ""General public"",
+  ""opinion"": ""The government needs to actively promote digital literacy among all citizens."",
+  ""proposed_action"": ""Implement initiatives to enhance digital skills training programs.""
+}
+```"
+Ugzot5mgECsgb-Ra8v54AaABAg,1,True,,"{""issue"": ""8K screens"", ""stakeholder"": ""Students"", ""opinion"": ""8K screens are better than current displays"", ""proposed_action"": null}"
+UgzpAgqqEY5MrGUEJeB4AaABAg,1,True,,"{""issue"": ""Teacher workload"", ""stakeholder"": ""Teachers"", ""opinion"": ""The teacher workload is excessive"", ""proposed_action"": null}"
+UgzyHI7emO5yDqtWpWF4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Teachers are overwhelmed by their workloads."",
+  ""proposed_action"": null
+}
+```"
+UgwyrasHIHskrMdLiSp4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""No opinion provided"", ""proposed_action"": null}"
+UgxoGAch19XeWdQP4xV4AaABAg,1,True,,"{""issue"": ""Sri Lankan Tamil script usage"", ""stakeholder"": ""Sinhalese speakers"", ""opinion"": ""Sri Lankan Tamil script is not widely used"", ""proposed_action"": null}"
+UgxtISTk_BQ42RuLdih4AaABAg.AQh6AX57v_HAQh8hgqX00k,1,True,,"```json
+{
+  ""issue"": ""Class schedule"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current class schedule is inconvenient for students to manage their time effectively."",
+  ""proposed_action"": null
+}
+```"
+UgybI7x8jUrBN_9NXOd4AaABAg.AKudH_71sMTAKzQCJ9K3XE,1,True,,"{
+  ""issue"": ""None specified"",
+  ""stakeholder"": ""None specified"",
+  ""opinion"": ""None specified"",
+  ""proposed_action"": null
+}"
+UgwHXFQiBtybinBc2XF4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Good faith on NPP and PM needed for education reforms"", ""proposed_action"": null}"
+Ugx5VrZ5GN5OMJ7Bv-N4AaABAg,1,True,,"{""issue"": ""Education reforms"", ""stakeholder"": ""General public"", ""opinion"": ""Education reforms should be implemented in SL"", ""proposed_action"": ""PM - Harini should be supported""}"
+UgyFwQ0YU0L5MBFwl9F4AaABAg,1,True,,"{""issue"": ""Education quality"", ""stakeholder"": ""All stakeholders"", ""opinion"": ""Opposition wants to reject education reforms"", ""proposed_action"": null}"
+UgyKlloKIkD2zBAX3MZ4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""No opinion provided"", ""proposed_action"": null}"
+UgyXdFLH6CICyGt7A-t4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""Harini should lead the discussion"", ""proposed_action"": null}"
+Ugyh6dw0tL906rjMppl4AaABAg,1,True,,"{""issue"": ""Educational reforms"", ""stakeholder"": ""Public"", ""opinion"": ""Good program; excellent coverage; healthy public involvement is beneficial for educational reforms"", ""proposed_action"": null}"
+UgykQJbB5h15EcA0c4V4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Education system changes affecting student studies"",
+  ""stakeholder"": ""Future generations of students"",
+  ""opinion"": ""Changes in the educational system should not negatively impact future students like myself."",
+  ""proposed_action"": ""Consider the potential impacts on future generations""
+}
+```"
+Ugy_JZEG5R9HKcDkRvh4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Educational policies"",
+  ""stakeholder"": ""All stakeholders involved in education"",
+  ""opinion"": ""There are outdated educational policies affecting all stakeholders."",
+  ""proposed_action"": ""Update and modernize educational policies to better serve all stakeholders.""
+}
+```"
+UgynbLPaUGAhcBc6D614AaABAg,1,True,,"{""issue"": ""None specified"", ""stakeholder"": ""Students"", ""opinion"": ""There are no specific issues mentioned regarding school education."", ""proposed_action"": null}"
+Ugw9RiN4NWgZorlGAhp4AaABAg,1,True,,"{""issue"": ""Bed sheets shortage"", ""stakeholder"": ""Students"", ""opinion"": ""There is a shortage of bed sheets"", ""proposed_action"": null}"
+UgwZt-yeZF5g50Dnomt4AaABAg,1,True,,"{""issue"": ""Student participation in class activities"", ""stakeholder"": ""Students"", ""opinion"": ""Students are not participating enough in class activities"", ""proposed_action"": null}"
+UgwgyC_DDaRHU70cFIV4AaABAg,1,True,,"{""issue"": ""Education infrastructure development"", ""stakeholder"": ""All stakeholders involved in education"", ""opinion"": ""There is a need to develop better educational infrastructure."", ""proposed_action"": null}"
+UgxEeb5mdeoDZHPU4nd4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher training"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""Teacher training needs improvement to enhance teaching quality."",
+  ""proposed_action"": null
+}
+```"
+UgxIoAMVOaFTxDdnqEd4AaABAg.AKlsi7JFvIuAKn0wGa6EH3,1,True,,"{""issue"": ""Student detention"", ""stakeholder"": ""Students"", ""opinion"": ""Detention is unfair"", ""proposed_action"": null}"
+UgxXnxX_H_JhSrL_N594AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher training"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""New teaching methods require updated teacher skills."",
+  ""proposed_action"": ""Provide additional training to teachers.""
+}
+```"
+Ugxc3MEmr9HnHxHZIrF4AaABAg,1,True,,"{
+  ""issue"": ""School curriculum"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Curriculum needs to be updated regularly to reflect current educational trends."",
+  ""proposed_action"": ""Regularly review and update the curriculum.""
+}"
+Ugxjy5g6DX_bcfKZbGJ4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""There are too many tasks assigned to teachers."",
+  ""proposed_action"": ""Reduce teacher workload""
+}
+```"
+Ugxl0rSZJ-Lx0ybtB5V4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Classroom management"",
+  ""stakeholder"": ""Teachers and students"",
+  ""opinion"": ""Classroom management needs improvement to ensure effective learning."",
+  ""proposed_action"": ""Implement new classroom management strategies.""
+}
+```"
+UgxwT-Zwu1UvP7_3zpl4AaABAg,1,True,,"{
+  ""issue"": ""Teacher-student interaction"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There is less communication between teachers and students."",
+  ""proposed_action"": null
+}"
+Ugy8v4g91ArWMhMRgdN4AaABAg,1,True,,"{
+  ""issue"": ""Education funding"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There is a lack of funds allocated to education."",
+  ""proposed_action"": ""Increase educational funding""
+}"
+Ugyea5LRqNyZSjNam_B4AaABAg,1,True,,"{""issue"": ""Student discipline"", ""stakeholder"": ""Students"", ""opinion"": ""Students are being disciplined harshly by teachers."", ""proposed_action"": null}"
+UgygtSNZ1aGiXY2MKnF4AaABAg,1,True,,"{""issue"": ""Teacher workload"", ""stakeholder"": ""Teachers"", ""opinion"": ""The teacher workload is excessive"", ""proposed_action"": null}"
+Ugz60WC7n1Yhv6CseFJ4AaABAg.Ac8h47msoyAAcCtrB0UoO6,1,True,,"```json
+{
+  ""issue"": ""Classroom overcrowding"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There are too many students in classrooms."",
+  ""proposed_action"": null
+}
+```"
+UgzFBpCKbzVfKFOsBjJ4AaABAg.AS_fIKzGinkASaXd7AN_yv,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""I don't like the new rules"", ""proposed_action"": null}"
+Ugzkb5jtgMtWAJP6AMN4AaABAg,1,True,,"{
+  ""issue"": ""School transportation"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""School buses are overcrowded and unsafe."",
+  ""proposed_action"": ""Investigate and address overcrowding issues.""
+}"
+UgztxAOXZc0MKI4VL1l4AaABAg,1,True,,"{""issue"": ""Education reforms in 2023"", ""stakeholder"": ""General public"", ""opinion"": ""There are changes happening in education reforms in 2023"", ""proposed_action"": null}"
+UgxMCGyK_dxIeMFL8wR4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Curriculum changes"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The curriculum has been changed without proper consultation."",
+  ""proposed_action"": ""Consult stakeholders before making significant changes to the curriculum.""
+}
+```"
+UgxgH4JKJT09y5LSlSN4AaABAg,1,True,,"{
+  ""issue"": ""Educational methods"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current educational approach lacks creativity and engagement."",
+  ""proposed_action"": ""Implement more interactive and engaging teaching methods.""
+}"
+UgyJiYad4zwLtKvD8GF4AaABAg,1,True,,"{""issue"": ""New syllabus implementation"", ""stakeholder"": ""Students"", ""opinion"": ""The new syllabus has changed many things"", ""proposed_action"": null}"
+UgzK9PzGIBjKcENSLv14AaABAg,1,True,,"{
+  ""issue"": ""Teacher's attitude towards students"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Teachers need to show more patience and understanding towards their students."",
+  ""proposed_action"": null
+}"
+Ugw-2TLAiAMggTCPmSd4AaABAg.AKkRn9aPtPqAKl3RNbzphI,1,True,,"```json
+{
+  ""issue"": ""Grading system"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The grading system does not provide sufficient flexibility to adjust GPA based on overall performance."",
+  ""proposed_action"": null
+}
+```"
+UgxKbxK64NH76lBQkdF4AaABAg,1,True,,"{""issue"": null, ""stakeholder"": null, ""opinion"": ""How to transfer between schools?"", ""proposed_action"": null}"
+UgxYd3YU-vS1tjqnWYx4AaABAg,1,True,,"{
+  ""issue"": ""Compulsory subjects"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""Too many subjects are causing stress to students at their age"",
+  ""proposed_action"": ""Reduce the number of compulsory subjects""
+}"
+UgxfspvEsFGMrqkkPYJ4AaABAg.AS6pYwKuhjzAS6ptyFiGuk,1,True,,"{""issue"": ""Teacher selection process"", ""stakeholder"": ""Teachers"", ""opinion"": ""Selection of teachers is important"", ""proposed_action"": null}"
+UgxlYLukieGv1_2mExh4AaABAg.ARynA7CBBifAS--u--IyEx,1,True,,"{""issue"": ""Education policy enforcement"", ""stakeholder"": ""Students"", ""opinion"": ""Forcing ideas on children without their consent is problematic"", ""proposed_action"": null}"
+Ugyp81VSQqoaWfd0wEN4AaABAg,1,True,,"{""issue"": ""School board structure"", ""stakeholder"": ""School administrators"", ""opinion"": ""The school board structure needs to be reformed"", ""proposed_action"": null}"
+Ugys0QcY2lwzrW8sWpB4AaABAg,1,True,,"{""issue"": ""Educated parents affecting child welfare"", ""stakeholder"": ""Parents"", ""opinion"": ""Educated parents seem to have little impact on their children's well-being"", ""proposed_action"": null}"
+Ugz-lfklfEOFGo2Gz8B4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Extra-curricular activities"",
+  ""stakeholder"": ""Children, parents, teachers"",
+  ""opinion"": ""Extra-curricular activities are beneficial for children's minds"",
+  ""proposed_action"": null
+}
+```"
+UgwCWqVhtvNbbp6J2n54AaABAg.AWzdk1ld-dOAWzecSzd2AE,1,True,,"{""issue"": ""Ranking system implementation"", ""stakeholder"": ""Students"", ""opinion"": ""Ranking system is being implemented without proper discussion among students."", ""proposed_action"": null}"
+Ugx8Ul3OJTYlNGOzfyZ4AaABAg,1,True,,"{""issue"": ""Credit card usage by students"", ""stakeholder"": ""Students"", ""opinion"": ""Credit card usage is increasing among students"", ""proposed_action"": null}"
+UgySnDAFyyC6xRbw8fh4AaABAg,1,True,,"{""issue"": ""Credit-based salary system"", ""stakeholder"": ""Teachers"", ""opinion"": ""A credit-based salary system would benefit Guruvayur teachers"", ""proposed_action"": null}"
+UgzgVTQByScE1MZ1gv94AaABAg,1,True,,"```json
+{
+  ""issue"": ""Subject-specific exams vs. General Exam"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""Subject-specific exams are more appropriate than general exams."",
+  ""proposed_action"": null
+}
+```"
+Ugw6L7ahXIdzUbJ_0Lp4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Class fees"",
+  ""stakeholder"": ""Parents"",
+  ""opinion"": ""Class fees are high and unreasonable."",
+  ""proposed_action"": ""Reduce class fees to make them more affordable.""
+}
+```"
+UgxGvjFMBt5nZTqHO1d4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""More work is being assigned to teachers without additional support."",
+  ""proposed_action"": ""Provide more resources and training for teachers.""
+}
+```"
+UgxL4NuyjlxVh5FHw0h4AaABAg.APFhOlG8bhWAPFkxX0CMhY,1,True,,"{""issue"": ""Classroom management"", ""stakeholder"": ""Students"", ""opinion"": ""Teachers are not managing classes well"", ""proposed_action"": null}"
+Ugxj9rthKWjWZ0hTEoZ4AaABAg,1,True,,"```json
+{
+  ""issue"": ""School start time"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The current school start time is inconvenient for students."",
+  ""proposed_action"": null
+}
+```"
+Ugxn7HkG01uTBSEpk9x4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""There are too many tasks assigned to teachers."",
+  ""proposed_action"": ""Reduce teacher workload""
+}
+```"
+Ugydx49upc4xbN-pZzd4AaABAg,1,True,,"{""issue"": ""Teacher workload"", ""stakeholder"": ""Teachers"", ""opinion"": ""Students are being asked to work hard without proper support"", ""proposed_action"": null}"
+Ugz87SHioYr1lLydQpJ4AaABAg,1,True,,"{""issue"": ""Teacher-student interaction"", ""stakeholder"": ""Students"", ""opinion"": ""There is less communication between teachers and students"", ""proposed_action"": null}"
+UgzBL5h7JUTjhDNek2F4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher workload"",
+  ""stakeholder"": ""Teachers"",
+  ""opinion"": ""There is an excessive amount of work for teachers."",
+  ""proposed_action"": ""Reduce teacher workload""
+}
+```"
+UgzJuA_-eDZQWevkncV4AaABAg,1,True,,"{""issue"": ""Education reform"", ""stakeholder"": ""Students"", ""opinion"": ""No specific opinion mentioned"", ""proposed_action"": null}"
+UgzWKlv5G4j14b3Yhel4AaABAg,1,True,,"{
+  ""issue"": ""No specific issue mentioned"",
+  ""stakeholder"": ""None specified"",
+  ""opinion"": ""No opinion expressed"",
+  ""proposed_action"": null
+}"
+Ugzd4HcxS0_lIlRkUJN4AaABAg,1,True,,"{""issue"": ""Teacher workload"", ""stakeholder"": ""Teachers"", ""opinion"": ""There are too many tasks assigned to teachers"", ""proposed_action"": null}"
+UgwP804TYLC_qUrhp6t4AaABAg,1,True,,"{""issue"": ""Education duration"", ""stakeholder"": ""Students"", ""opinion"": ""The current school schedule is too long"", ""proposed_action"": null}"
+UgwZIdGOXLDUokKdrHJ4AaABAg,1,True,,"{""issue"": ""Math curriculum"", ""stakeholder"": ""Students"", ""opinion"": ""There are unclear aspects to the math curriculum"", ""proposed_action"": null}"
+UgwddDzJ65OmL4j6Hg94AaABAg,1,True,,"```json
+{
+  ""issue"": ""Credit distribution"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""There are insufficient credits for some subjects."",
+  ""proposed_action"": ""Ensure all subjects receive at least 3 credits.""
+}
+```"
+UgxkDp8D2T5F5d0eHdV4AaABAg,1,True,,"{""issue"": ""school duration"", ""stakeholder"": ""students"", ""opinion"": ""The current school schedule is too long and causes fatigue"", ""proposed_action"": null}"
+UgyjhEiQ_Ihz08nBslZ4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher salaries"",
+  ""stakeholder"": ""Educational staff (teachers)"",
+  ""opinion"": ""Teachers' salaries are insufficient to maintain their quality."",
+  ""proposed_action"": ""Increase teacher salaries""
+}
+```"
+Ugz2sGQyEjpE8M75J2R4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Teacher-student interaction"",
+  ""stakeholder"": ""Teachers and students"",
+  ""opinion"": ""There needs to be more interaction between teachers and students."",
+  ""proposed_action"": null
+}
+```"
+Ugz9b7F4JrBEhqdEgwF4AaABAg,1,True,,"```json
+{
+  ""issue"": ""Mathematics teaching methods"",
+  ""stakeholder"": ""Students"",
+  ""opinion"": ""The traditional teaching method is outdated and ineffective."",
+  ""proposed_action"": null
+}
+```"

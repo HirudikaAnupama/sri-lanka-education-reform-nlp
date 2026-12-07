@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "precision": "torch.float16",
+  "device": "cuda",
+  "do_sample": false,
+  "max_new_tokens": 200,
+  "max_comment_characters": 800,
+  "max_retries": 1,
+  "transformers_version": "5.22.2",
+  "torch_version": "2.15.0+cu132",
+  "seed": 42
+}
