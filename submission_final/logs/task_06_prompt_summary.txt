@@ -1,0 +1,49 @@
+SYSTEM:
+You write short, careful summaries of YouTube comments about school education reforms in Sri Lanka. You report only what the numbered comments say.
+
+USER:
+Theme: Curriculum and Subject Changes
+Reader: curriculum planners at the Ministry of Education and the National Institute of Education
+
+Comments:
+[C01] Don't the kids want a future, a new world? The majority of the children who oppose the new system of education are not in international schools or in the country, where education is very successful, simple and attractive. Why are these things disgusting to our country's children?
+[C02] Tell your child to choose history and aesthetics, and then see how he'll curse you when he grows up and starts looking for a job.
+[C03] Kids forget about religion. It needs a different subject, ekakata thiyenna.
+[C04] The unprecedented educational change in five decades will have to be realized in order to move forward with the students' potential.
+[C05] History doesn't have to be necessary, because you can't put everything on the child's shoulders to prepare a child for the world of work, so it's best to use it as a choice, because how history fails children.
+[C06] Why do people with old-fashioned ideas go further into the world's least developed country while still studying the history of Buddhism because future generations don't get what they need in schools? In the developed world, schools do not have the opportunity to teach these subjects to children. Some of them go to church on Sundays, and those in ne
+[C07] Think about it! If the teaching of the history of the country and of the world in a country is excluded as a subject, it must be a political decision, not a decision of academics. It is clear that ignorance of the history of the world and of Sri Lanka has led to the failure of our political and economic plans in Sri Lanka.
+[C08] [USER] Yes, history is an essential subject. It should not be lost.
+[C09] If Brother Wheat's school book is forced to be read by schoolchildren, good people still think it's the old school of medicine. If you read this book, how can you make people understand the social changes that have taken place?
+[C10] What can we do after studying history? We can only develop habits like respecting the motherland. Nothing else.
+[C11] A religious lesson must be a lesson. There's nothing wrong with that. It is a good thing that history is a desirable subject of fine art. The politicians union teachers union will come up with solutions for their own self-interest. Education reform is essential for Sri Lanka.
+[C12] Math, science, technology, children don't need history.
+[C13] How wonderful it is to have an educated man, to lose the foolish way of educating those who do not understand.
+[C14] In accordance with the new curriculum, full instruction should be given in the school. If the students are able to improve only through the upper class, then further apprenticeships will be conducted according to the new curriculum.
+[C15] we are not here to learn history. we are here to make history. history as a school subject is useless af
+[C16] Give those extra poisons the name "special poison". Teach history through a smart TV with the help of videos from the National Institute of Education.
+[C17] History must exist in a new way or a nation without history will be built.
+[C18] Right. There is a real need for abuse reform. In an age where children in countries around the world are adopting modern techniques, this is the best opportunity for children who get lost in outdated books and see a seemingly slave-like abuse.
+[C19] If that's all gone, all right, you're gonna have to teach history about what our ancestors did, the way we beat countries, the way we taught the next kids how to sew corn, and now we're done, great.
+[C20] It's not enough to teach history and art until age nine. Not everyone can do math the same way, and not everyone can do math the same way, and these people don't understand that this is an attempt to set a foundation for a path that children like to take.
+[C21] It doesn't matter if you've studied art or history. It doesn't matter if you've been accepted abroad.
+[C22] Now there's no history for kids to learn. You're still teaching yourself what we've learned.
+[C23] History knows that the country is still ruined by the bankrupt Rajapaksa. Slaves are ears.
+[C24] This is how international school modules also looks like. References, online websites are there but those sites are match for kids. If kids in same age at international school can work similar type of modules with paid money for long time now this will be good for local students as well.
+
+Write a summary of these comments for the reader, with exactly these five headings:
+Common concerns:
+Positive views:
+Disagreements:
+Proposed actions:
+Limitations:
+
+Rules:
+1. Under each heading write one to three bullet points. Start each bullet point with "- ". Each one is one sentence.
+2. End every bullet point with the codes of the comments that support it, for example [C03] [C11].
+3. Use only what the comments say. Do not add facts, numbers or opinions of your own.
+4. Write "some commenters" or "a few commenters". Never write "all", "everyone" or "the public".
+5. "Common concerns" are worries. "Positive views" are support for the reform or for a part of it.
+   "Disagreements" are points on which the comments differ. "Proposed actions" are things commenters say should be done.
+6. Under "Limitations", say which points rest on only one or two comments, or on unclear comments.
+7. If the comments give nothing for a heading, write "- None found in these comments."
