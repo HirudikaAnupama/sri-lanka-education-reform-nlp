@@ -1,0 +1,5 @@
+﻿script,records,Issue is correct,Stakeholder is correct,Opinion is correct,Proposed action is correct,Record has invented information,Language was misunderstood,Comment itself is ambiguous,All four fields are correct
+latin,30,86.7,76.7,56.7,86.7,40.0,26.7,16.7,46.7
+mixed,16,75.0,50.0,25.0,75.0,87.5,75.0,18.8,6.2
+sinhala,31,12.9,32.3,0.0,67.7,96.8,100.0,6.5,0.0
+tamil,23,26.1,43.5,8.7,52.2,87.0,95.7,13.0,4.3

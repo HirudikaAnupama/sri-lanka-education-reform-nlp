@@ -1,0 +1,98 @@
+SYSTEM:
+You write short, careful summaries of YouTube comments about school education reforms in Sri Lanka. You report only what the numbered comments say.
+
+
+===== USER PROMPT: Curriculum and Subject Changes =====
+Theme: Curriculum and Subject Changes
+Reader: curriculum planners at the Ministry of Education and the National Institute of Education
+
+Comments:
+[C01] Don't the kids want a future, a new world? The majority of the children who oppose the new system of education are not in international schools or in the country, where education is very successful, simple and attractive. Why are these things disgusting to our country's children?
+[C02] Tell your child to choose history and aesthetics, and then see how he'll curse you when he grows up and starts looking for a job.
+[C03] Kids forget about religion. It needs a different subject, ekakata thiyenna.
+[C04] The unprecedented educational change in five decades will have to be realized in order to move forward with the students' potential.
+[C05] History doesn't have to be necessary, because you can't put everything on the child's shoulders to prepare a child for the world of work, so it's best to use it as a choice, because how history fails children.
+[C06] Why do people with old-fashioned ideas go further into the world's least developed country while still studying the history of Buddhism because future generations don't get what they need in schools? In the developed world, schools do not have the opportunity to teach these subjects to children. Some of them go to church on Sundays, and those in ne
+[C07] Think about it! If the teaching of the history of the country and of the world in a country is excluded as a subject, it must be a political decision, not a decision of academics. It is clear that ignorance of the history of the world and of Sri Lanka has led to the failure of our political and economic plans in Sri Lanka.
+[C08] [USER] Yes, history is an essential subject. It should not be lost.
+[C09] If Brother Wheat's school book is forced to be read by schoolchildren, good people still think it's the old school of medicine. If you read this book, how can you make people understand the social changes that have taken place?
+[C10] What can we do after studying history? We can only develop habits like respecting the motherland. Nothing else.
+[C11] A religious lesson must be a lesson. There's nothing wrong with that. It is a good thing that history is a desirable subject of fine art. The politicians union teachers union will come up with solutions for their own self-interest. Education reform is essential for Sri Lanka.
+[C12] Math, science, technology, children don't need history.
+[C13] How wonderful it is to have an educated man, to lose the foolish way of educating those who do not understand.
+[C14] In accordance with the new curriculum, full instruction should be given in the school. If the students are able to improve only through the upper class, then further apprenticeships will be conducted according to the new curriculum.
+[C15] we are not here to learn history. we are here to make history. history as a school subject is useless af
+[C16] Give those extra poisons the name "special poison". Teach history through a smart TV with the help of videos from the National Institute of Education.
+[C17] History must exist in a new way or a nation without history will be built.
+[C18] Right. There is a real need for abuse reform. In an age where children in countries around the world are adopting modern techniques, this is the best opportunity for children who get lost in outdated books and see a seemingly slave-like abuse.
+[C19] If that's all gone, all right, you're gonna have to teach history about what our ancestors did, the way we beat countries, the way we taught the next kids how to sew corn, and now we're done, great.
+[C20] It's not enough to teach history and art until age nine. Not everyone can do math the same way, and not everyone can do math the same way, and these people don't understand that this is an attempt to set a foundation for a path that children like to take.
+[C21] It doesn't matter if you've studied art or history. It doesn't matter if you've been accepted abroad.
+[C22] Now there's no history for kids to learn. You're still teaching yourself what we've learned.
+[C23] History knows that the country is still ruined by the bankrupt Rajapaksa. Slaves are ears.
+[C24] This is how international school modules also looks like. References, online websites are there but those sites are match for kids. If kids in same age at international school can work similar type of modules with paid money for long time now this will be good for local students as well.
+
+Write a summary of these comments for the reader, with exactly these five headings:
+Common concerns:
+Positive views:
+Disagreements:
+Proposed actions:
+Limitations:
+
+Rules:
+1. Under each heading write one to three bullet points. Start each bullet point with "- ". Each one is one sentence.
+2. End every bullet point with the codes of the comments that support it, for example [C03] [C11].
+3. Use only what the comments say. Do not add facts, numbers or opinions of your own.
+4. Write "some commenters" or "a few commenters". Never write "all", "everyone" or "the public".
+5. "Common concerns" are worries. "Positive views" are support for the reform or for a part of it.
+   "Disagreements" are points on which the comments differ. "Proposed actions" are things commenters say should be done.
+6. Under "Limitations", say which points rest on only one or two comments, or on unclear comments.
+7. If the comments give nothing for a heading, write "- None found in these comments."
+
+
+===== USER PROMPT: Teachers, School Hours and Tuition =====
+Theme: Teachers, School Hours and Tuition
+Reader: school principals and the people who plan teacher training and school timetables
+
+Comments:
+[T01] You're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the teacher, you're the
+[T02] Now, those puppies are going to dance again. You can't do this. You can't do this.
+[T03] Congratulations. If students can stay 2-3 hours at a tuition class, why they cannot stay at school? And the best to stop tuition classes. The same teacher at school, teaching much better at his/her tuition class than school. Purely businesses.
+[T04] Keep the school curriculum up to date, sir.
+[T05] It's no use doing all this, and now teachers are afraid to give advice to a child. The puzzle system is completely out of order. I'm scared when I think about the future of my children. If possible, bring in rules that build up children's discipline. Or whatever you learn will be useless.
+[T06] If you don't teach, you don't need teachers, okay? Because I think if you put some robots in the teacher's place, it'll be better for the kid without the teachers interfering.
+[T07] They don't teach in schools, they don't teach, they're afraid we're going to lose our existence, and teachers who know about this aren't nervous.
+[T08] However, the duration for each lesson varies according to the subject. Some lessons are set for 10 hours, some for 20 hours, and some for 30 hours. Since this approach gives importance to students’ skills, activities like rote memorization and mere writing have been reduced, and practical work has been increased. Therefore, this will be more suitab
+[T09] In this way, the child's parents' hard work prevents the teachers from taking the free time exams.
+[T10] I don't teach maths in the middle of nowhere.
+[T11] What about schools that do not have enough classrooms when students take different courses? 14 This is the subject of the lessons, is it not?
+[T12] There are no teachers to teach new subjects. Girls don't work in schools. You're wearing a saddle, you're running there, you're running here.
+[T13] Don't stop. You're yelling at the tutors. They want me to fuck them up.
+[T14] Religion is a must. Most students in India don't know what Divyavaram is. Sometimes students have to study.
+[T15] Teachers need to stop bringing phones into the classroom. Most teachers are on the phone. The tuition culture is largely due to the lack of teaching in schools.
+[T16] You'd expect the right parents to help you at school, but if you don't, it's unfair to the kids.
+[T17] When the bear is washed off, eat a few sticks and go to sleep, shut up.
+[T18] Teachers don't do that. A child who doesn't work is trying to work. But some kids try to escape without working. It's got a lot of things that the kid has taken up. Practical subjects must be practical, making it easier for children to score.
+[T19] Teaching 50 minutes of the old-fashioned way will be hard. But to learn a new way, children have to be willing.
+[T20] It doesn't matter if school is 10 hours long, as most teachers can't teach.
+[T21] When he was a kid, he was a college kid. The kid is in school for five hours a day. And the child's remaining five hours of modeling are spent at home with the parents? What are you doing at the university?
+[T22] In the end, kids don't go to school, they don't go to school, they don't go to school, they don't go to school.
+[T23] There's a teacher who doesn't know about the other kids, and he doesn't care about his two kids, so who's to say they're mentally ill?
+[T24] Some subjects don't have teachers. Those who do go to school, they just don't learn.
+
+Write a summary of these comments for the reader, with exactly these five headings:
+Common concerns:
+Positive views:
+Disagreements:
+Proposed actions:
+Limitations:
+
+Rules:
+1. Under each heading write one to three bullet points. Start each bullet point with "- ". Each one is one sentence.
+2. End every bullet point with the codes of the comments that support it, for example [T03] [T11].
+3. Use only what the comments say. Do not add facts, numbers or opinions of your own.
+4. Write "some commenters" or "a few commenters". Never write "all", "everyone" or "the public".
+5. "Common concerns" are worries. "Positive views" are support for the reform or for a part of it.
+   "Disagreements" are points on which the comments differ. "Proposed actions" are things commenters say should be done.
+6. Under "Limitations", say which points rest on only one or two comments, or on unclear comments.
+7. If the comments give nothing for a heading, write "- None found in these comments."

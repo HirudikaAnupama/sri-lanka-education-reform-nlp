@@ -1,0 +1,269 @@
+{
+  "Curriculum and Subject Changes": {
+    "reader": "curriculum planners at the Ministry of Education and the National Institute of Education",
+    "prefix": "C",
+    "raw_summary": "**Common Concerns:**  \n- Many parents worry about the loss of traditional values and cultural heritage due to the new curriculum.  \n- Some fear that the new curriculum might not adequately prepare students for the workforce.  \n- There is concern over the lack of practical skills being emphasized over theoretical knowledge.  \n\n**Positive Views:**  \n- Commenter [C04] believes that the educational change is necessary to unlock students' potential.  \n- Commenter [C08] supports the importance of including history as an essential subject.  \n- Commenter [C10] suggests that learning history helps develop respect for the country.  \n\n**Disagreements:**  \n- Commenter [C02] criticizes the current system for making children curse later in life.  \n- Commenter [C06] questions why some people continue to study Buddhist history despite its relevance in less developed countries.  \n- Commenter [C17] argues that history should be presented differently to avoid historical ignorance leading to political failures.  \n\n**Proposed Actions:**  \n- Commenter [C05] suggests using history as a choice rather than a necessity.  \n- Commenter [C11] advocates for a balanced approach between various subjects.  \n- Commenter [C15] proposes focusing on practical skills alongside theoretical knowledge.  \n\n**Limitations:**  \n- Limited information on specific proposals or detailed action steps.  \n- Some comments are vague or unclear, making it difficult to determine exact positions.  \n- Lack of consensus among commenters regarding certain aspects of the proposed reforms.",
+    "points": [
+      {
+        "section": "Common concerns",
+        "point": "Many parents worry about the loss of traditional values and cultural heritage due to the new curriculum.",
+        "cited_ids": []
+      },
+      {
+        "section": "Common concerns",
+        "point": "Some fear that the new curriculum might not adequately prepare students for the workforce.",
+        "cited_ids": []
+      },
+      {
+        "section": "Common concerns",
+        "point": "There is concern over the lack of practical skills being emphasized over theoretical knowledge.",
+        "cited_ids": []
+      },
+      {
+        "section": "Positive views",
+        "point": "Commenter [C04] believes that the educational change is necessary to unlock students' potential.",
+        "cited_ids": [
+          "C04"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Commenter [C08] supports the importance of including history as an essential subject.",
+        "cited_ids": [
+          "C08"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Commenter [C10] suggests that learning history helps develop respect for the country.",
+        "cited_ids": [
+          "C10"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Commenter [C02] criticizes the current system for making children curse later in life.",
+        "cited_ids": [
+          "C02"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Commenter [C06] questions why some people continue to study Buddhist history despite its relevance in less developed countries.",
+        "cited_ids": [
+          "C06"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Commenter [C17] argues that history should be presented differently to avoid historical ignorance leading to political failures.",
+        "cited_ids": [
+          "C17"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Commenter [C05] suggests using history as a choice rather than a necessity.",
+        "cited_ids": [
+          "C05"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Commenter [C11] advocates for a balanced approach between various subjects.",
+        "cited_ids": [
+          "C11"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Commenter [C15] proposes focusing on practical skills alongside theoretical knowledge.",
+        "cited_ids": [
+          "C15"
+        ]
+      },
+      {
+        "section": "Limitations",
+        "point": "Limited information on specific proposals or detailed action steps.",
+        "cited_ids": []
+      },
+      {
+        "section": "Limitations",
+        "point": "Some comments are vague or unclear, making it difficult to determine exact positions.",
+        "cited_ids": []
+      },
+      {
+        "section": "Limitations",
+        "point": "Lack of consensus among commenters regarding certain aspects of the proposed reforms.",
+        "cited_ids": []
+      }
+    ],
+    "qualification": "These points come from 24 sampled YouTube comments on this theme. 21 of them were machine-translated into English. They show what some commenters wrote. They do not measure public opinion.",
+    "prompt_tokens": 1254,
+    "seconds": 22
+  },
+  "Teachers, School Hours and Tuition": {
+    "reader": "school principals and the people who plan teacher training and school timetables",
+    "prefix": "T",
+    "raw_summary": "**Common Concerns:**  \n- Students struggle with staying focused during long hours outside school (T02)  \n- Lack of consistency between school and tutoring (T03)  \n- Disruption caused by excessive homework (T04)  \n- Insufficient resources for non-teaching staff (T11)  \n- Overemphasis on rote learning and neglect of practical skills (T08)  \n\n**Positive Views:**  \n- Keeping school curriculum updated (T04)  \n- Implementing rules to improve discipline (T05)  \n- Using technology to reduce interference (T06)  \n- Encouraging parental involvement (T16)  \n- Limiting distractions in the classroom (T19)  \n\n**Disagreements:**  \n- Questioning the necessity of long school hours (T02)  \n- Doubts about the effectiveness of tutoring over schooling (T03)  \n- Criticism of current teaching methods (T08)  \n- Concerns about the impact on mental health (T22)  \n\n**Proposed Actions:**  \n- Introducing rules to enhance student discipline (T05)  \n- Reducing reliance on tutoring (T03)  \n- Emphasizing practical skills over rote memorization (T08)  \n- Allowing flexibility in lesson durations based on subjects (T08)  \n\n**Limitations:**  \n- Limited consensus on the ideal length of school hours (T02)  \n- Unclear stance on whether tutoring is beneficial (T03)  \n- Varying levels of agreement on specific teaching practices (T08)  \n- No clear evidence supporting the benefits of technology in education (T06)",
+    "points": [
+      {
+        "section": "Common concerns",
+        "point": "Students struggle with staying focused during long hours outside school (T02)",
+        "cited_ids": [
+          "T02"
+        ]
+      },
+      {
+        "section": "Common concerns",
+        "point": "Lack of consistency between school and tutoring (T03)",
+        "cited_ids": [
+          "T03"
+        ]
+      },
+      {
+        "section": "Common concerns",
+        "point": "Disruption caused by excessive homework (T04)",
+        "cited_ids": [
+          "T04"
+        ]
+      },
+      {
+        "section": "Common concerns",
+        "point": "Insufficient resources for non-teaching staff (T11)",
+        "cited_ids": [
+          "T11"
+        ]
+      },
+      {
+        "section": "Common concerns",
+        "point": "Overemphasis on rote learning and neglect of practical skills (T08)",
+        "cited_ids": [
+          "T08"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Keeping school curriculum updated (T04)",
+        "cited_ids": [
+          "T04"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Implementing rules to improve discipline (T05)",
+        "cited_ids": [
+          "T05"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Using technology to reduce interference (T06)",
+        "cited_ids": [
+          "T06"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Encouraging parental involvement (T16)",
+        "cited_ids": [
+          "T16"
+        ]
+      },
+      {
+        "section": "Positive views",
+        "point": "Limiting distractions in the classroom (T19)",
+        "cited_ids": [
+          "T19"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Questioning the necessity of long school hours (T02)",
+        "cited_ids": [
+          "T02"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Doubts about the effectiveness of tutoring over schooling (T03)",
+        "cited_ids": [
+          "T03"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Criticism of current teaching methods (T08)",
+        "cited_ids": [
+          "T08"
+        ]
+      },
+      {
+        "section": "Disagreements",
+        "point": "Concerns about the impact on mental health (T22)",
+        "cited_ids": [
+          "T22"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Introducing rules to enhance student discipline (T05)",
+        "cited_ids": [
+          "T05"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Reducing reliance on tutoring (T03)",
+        "cited_ids": [
+          "T03"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Emphasizing practical skills over rote memorization (T08)",
+        "cited_ids": [
+          "T08"
+        ]
+      },
+      {
+        "section": "Proposed actions",
+        "point": "Allowing flexibility in lesson durations based on subjects (T08)",
+        "cited_ids": [
+          "T08"
+        ]
+      },
+      {
+        "section": "Limitations",
+        "point": "Limited consensus on the ideal length of school hours (T02)",
+        "cited_ids": [
+          "T02"
+        ]
+      },
+      {
+        "section": "Limitations",
+        "point": "Unclear stance on whether tutoring is beneficial (T03)",
+        "cited_ids": [
+          "T03"
+        ]
+      },
+      {
+        "section": "Limitations",
+        "point": "Varying levels of agreement on specific teaching practices (T08)",
+        "cited_ids": [
+          "T08"
+        ]
+      },
+      {
+        "section": "Limitations",
+        "point": "No clear evidence supporting the benefits of technology in education (T06)",
+        "cited_ids": [
+          "T06"
+        ]
+      }
+    ],
+    "qualification": "These points come from 24 sampled YouTube comments on this theme. 22 of them were machine-translated into English. They show what some commenters wrote. They do not measure public opinion.",
+    "prompt_tokens": 1229,
+    "seconds": 26
+  }
+}
